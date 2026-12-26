@@ -31,6 +31,8 @@ bash vps-bench.sh full 2>&1 | tee bench-$(hostname)-$(date +%m%d).txt
 ## 数据解读
 
 - 配套教程：[新机验机指南：10 分钟判断这台 VPS 值不值](https://vpsguide.dev/articles/2026-12-22-benchmark)
+- [泽御云三周年庆：4核4G 香港精品 CN2 拼团 388 元/年，本站实测电信 29ms 回程走 CN2](https://vpsguide.dev/articles/2026-12-25-zeyuyun-3rd-anniversary)
+- [恒创科技 2027 新年特惠：海外云服务器 ¥315/14个月，1.5 折口径要看懂](https://vpsguide.dev/articles/2026-12-25-henghost-newyear-sale)
 - 更多 VPS 内容：[VPS推荐指南](https://vpsguide.dev)
 
 ## License
