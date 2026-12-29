@@ -54,6 +54,8 @@ bash vps-bench.sh full 2>&1 | tee bench-$(hostname)-$(date +%m%d).txt
 - [验机命令生成器](https://vpsguide.dev/tools/bench) · [VPS 工具箱](https://vpsguide.dev/tools)
 - [泽御云三周年庆：4核4G 香港精品 CN2 拼团 388 元/年，本站实测电信 29ms 回程走 CN2](https://vpsguide.dev/articles/2026-12-25-zeyuyun-3rd-anniversary)
 - [恒创科技 2027 新年特惠：海外云服务器 ¥315/14个月，1.5 折口径要看懂](https://vpsguide.dev/articles/2026-12-25-henghost-newyear-sale)
+- [RAKsmart 2027 新年活动：VPS $3.99/月起、年付 $49.90 起，圣何塞双 ISP 与 CN2 怎么选](https://vpsguide.dev/articles/2026-12-28-raksmart-newyear-vps)
+- [免费 VPS 与试用额度怎么选：永久免费层、绑卡门槛与超量计费避坑](https://vpsguide.dev/articles/2026-12-28-free-vps-guide)
 - 更多 VPS 内容：[VPS推荐指南](https://vpsguide.dev)
 
 ## License
