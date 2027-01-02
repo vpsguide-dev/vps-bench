@@ -56,6 +56,8 @@ bash vps-bench.sh full 2>&1 | tee bench-$(hostname)-$(date +%m%d).txt
 - [恒创科技 2027 新年特惠：海外云服务器 ¥315/14个月，1.5 折口径要看懂](https://vpsguide.dev/articles/2026-12-25-henghost-newyear-sale)
 - [RAKsmart 2027 新年活动：VPS $3.99/月起、年付 $49.90 起，圣何塞双 ISP 与 CN2 怎么选](https://vpsguide.dev/articles/2026-12-28-raksmart-newyear-vps)
 - [免费 VPS 与试用额度怎么选：永久免费层、绑卡门槛与超量计费避坑](https://vpsguide.dev/articles/2026-12-28-free-vps-guide)
+- [CloudCone 圣诞优惠与黑五款对比：XMAS26 不是马甲，但纯 SSD 入门款黑五还更便宜](https://vpsguide.dev/articles/2027-01-01-cloudcone-xmas26-vs-bf26)
+- [服务商导航使用指南：30 分钟用商家档案挑到合适的 VPS](https://vpsguide.dev/articles/2027-01-01-provider-navigation-guide)
 - 更多 VPS 内容：[VPS推荐指南](https://vpsguide.dev)
 
 ## License
